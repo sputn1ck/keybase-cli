@@ -1,0 +1,6 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "keybase-cli",
+  "version": "0.1.0",
+  "description": "Read and send Keybase chats through your local desktop session."
+}
